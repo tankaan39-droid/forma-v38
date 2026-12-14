@@ -1,0 +1,23 @@
+{
+  "name": "forma-v38",
+  "version": "0.1.0",
+  "author": "tankaan39-droid (https://github.com/tankaan39-droid)",
+  "repository": {"type": "git", "url": "git+https://github.com/tankaan39-droid/forma-v38.git"},
+  "bugs": {"url": "https://github.com/tankaan39-droid/forma-v38/issues"},
+  "homepage": "https://github.com/tankaan39-droid/forma-v38#readme",
+  "keywords": ["football", "jersey", "sportswear", "3d", "webgl", "canvas"],
+  "description": "Selected production modules from FORMA Tasarım Stüdyosu V38",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {".": {"types": "./dist/forma.d.mts", "import": "./dist/forma.mjs"}},
+  "files": ["dist", "docs", "v38.json", "README.md", "LICENSE", "NOTICE"],
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "verify": "node tools/verify.mjs",
+    "build": "node tools/build.mjs",
+    "prepack": "node tools/build.mjs",
+    "test": "node tools/build.mjs && node --test tests/*.test.cjs tests/*.test.mjs",
+    "example": "node tools/build.mjs && node examples/inspect.mjs"
+  }
+}

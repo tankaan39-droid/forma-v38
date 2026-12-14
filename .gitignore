@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+*.pem
+*.key
+*.tgz
+*.zip
+*.log
+.openai/
+.DS_Store

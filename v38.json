@@ -1,0 +1,23 @@
+{
+  "release": "FORMA V38",
+  "files": {
+    "public/studio/fit6-render.js": "92b9e8ada0ce1058302a512ca61c34a106e1052f99fdded3fbad2f344b8e29c3",
+    "public/studio/tailoring.js": "31c82797ebb24ffbc49da1c21f7741d5be41b32c03859adf97e7ae8f6662647a",
+    "public/studio/kit9.js": "24907a94b2a4c079816faa1039cddb3b8e11f3869d51bb2bf0c431ed722d8163",
+    "public/studio/patterns.js": "3f406534fae970ce9a60902ac3481a8db3ae1380247736d49a93d479d18f93c2",
+    "public/studio/artwork-core.js": "8e2849145a336c6a8e6c0973cfd84baa695ad232bb2bfd99a020c844983d3ed5",
+    "public/studio/back-panel.js": "011dfaad28ea9297a5c43d0e8f312989a19f2e8e0f127656deb4059905c4bf5e",
+    "public/studio/logo-alignment.js": "da15e06d4e6520dd66a2ab234f65fb3c622b270a24adeab2b22eeffa1416017c",
+    "public/studio/readability-core.js": "04644b50ca27063aeb1ac060a1a60e5255af82ba484eba6929afbfebd3642fe9",
+    "public/studio/fabric-surface.js": "f6d6ecdbefd2942ca956568bd0bfd69f388c359696def983c8cc0478d04a5c94",
+    "public/studio/export-core.js": "e65f993a60f365512f6fb56d56ce307c3d3b25176a6ef0ee8c98e9862264b782",
+    "public/studio/fit6-crew.bin": "8a087624d415789a3df07d10e7f9adfc2f8681d66f38a1142213c06497da18b9",
+    "public/studio/fit6-v.bin": "ac22c8169e8163195281051ce3418a81e1149461ce21c7a95260072a4a4bf014",
+    "tests/fit6.test.cjs": "c9b55407360d8c23e08a583f89aed84fafbe0764f85214c92f18f680697131bb",
+    "tests/logo-alignment.test.cjs": "4c6cbc9fec03ccfb35261a40236e0525d6d44330f5f012e2c9bc62576a4eac26",
+    "public/studio/hex.js": "04b68f61696565c2ebd73d142d58107c20d5225f8b6a4ab30bdfc50627df575a"
+  },
+  "extract": {
+    "public/studio/hex.js": "public/studio/app.js"
+  }
+}
